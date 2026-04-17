@@ -17,7 +17,7 @@ db.serialize(() => {
         )
     `);
 
-    const slots = ["6AM-7AM", "7AM-8AM", "8AM-9AM"];
+    const slots = ["5AM-7AM", "7AM-8AM", "8AM-9AM"];
 
     slots.forEach((time) => {
         db.run(
